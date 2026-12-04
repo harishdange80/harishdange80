@@ -1,16 +1,30 @@
-## Hi there 👋
+# Harish Dange
+### Cybersecurity Intern | B.Tech Computer Science & Engineering
 
-<!--
-**harishdange80/harishdange80** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m building a career in cybersecurity and currently completing a paid internship with Cyber Police, Nagpur. My work includes handling case studies and getting practical exposure to digital-evidence workflows using write blockers and Cellebrite tools.
 
-Here are some ideas to get you started:
+## Current focus
+- Security operations and SOC fundamentals
+- Incident response and threat analysis
+- Digital forensics and evidence handling
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Experience
+**Cybersecurity Intern — Cyber Police, Nagpur** · October–Present  
+- Support case-study handling and review.
+- Gain exposure to digital-forensics workflows, write blockers, and Cellebrite.
+
+**Web Development Intern — Brainwave Matrix Solutions** · February–March 2025
+
+## Education
+**B.Tech, Computer Science & Engineering**  
+Guru Nanak Institute of Engineering and Technology · 2023–2027
+
+## Skills
+- Programming: Python, Java, C
+- Web: HTML, CSS, JavaScript, React, Node.js, Express.js
+- Foundations: computer networks, databases, cybersecurity fundamentals
+
+## Links
+- [Portfolio](https://harishdange.vercel.app/)
+- [LinkedIn](https://www.linkedin.com/in/harish-dange-333211350/)
+- [GitHub](https://github.com/harishdange80)
