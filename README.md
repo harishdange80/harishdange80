@@ -29,7 +29,10 @@ February–March 2025
 **Web:** JavaScript, React, Node.js, Express.js  
 **Foundations:** Computer networks, databases, cybersecurity fundamentals
 
-### Featured project
+### Featured projects
+**[SecureXon · Final-year cybersecurity project](https://github.com/harishdange80/Final-Year-Project)**  
+A proposed Flask-based security reconnaissance and vulnerability-scanning toolkit. The repository currently contains project documentation describing the planned features and architecture.
+
 **[VoteX · Educational Voting App Prototype](https://github.com/harishdange80/votex)**  
 A Flask and SQLite student project exploring authentication and webcam face-capture workflows. It is **not suitable for real elections**; the repository documents its security limitations.
 
