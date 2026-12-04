@@ -31,7 +31,7 @@ February–March 2025
 
 ### Featured projects
 **[SecureXon · Final-year cybersecurity project](https://github.com/harishdange80/Final-Year-Project)**  
-A proposed Flask-based security reconnaissance and vulnerability-scanning toolkit. The repository currently contains project documentation describing the planned features and architecture.
+A cybersecurity toolkit in progress. The first source module validates HTTP(S) targets and blocks private or local network addresses; the repository README outlines the broader planned scope.
 
 **[VoteX · Educational Voting App Prototype](https://github.com/harishdange80/votex)**  
 A Flask and SQLite student project exploring authentication and webcam face-capture workflows. It is **not suitable for real elections**; the repository documents its security limitations.
