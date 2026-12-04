@@ -39,4 +39,16 @@ Guru Nanak Institute of Engineering and Technology
 
 ---
 
+### Contribution activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harishdange80/harishdange80/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/harishdange80/harishdange80/output/github-contribution-grid-snake.svg">
+    <img alt="Animated view of my GitHub contribution graph" src="https://raw.githubusercontent.com/harishdange80/harishdange80/output/github-contribution-grid-snake.svg">
+  </picture>
+</p>
+
+<p align="center">The animation reflects actual activity shown on my GitHub contribution graph.</p>
+
 <p align="center">Nagpur, India · <a href="https://github.com/harishdange80">GitHub</a> · <a href="https://www.linkedin.com/in/harish-dange-333211350/">LinkedIn</a></p>
